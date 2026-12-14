@@ -121,14 +121,6 @@
       "Name": "Better Trade Menu"
     },
     {
-      "UUID": "b828c231-859e-46f8-b955-9a8ac1f3b610",
-      "Name": "RespecTadpoles"
-    },
-    {
-      "UUID": "c8505455-cdc6-4f0e-9d03-eb8b063c3547",
-      "Name": "RespecTadpolesCaitesCompPatch"
-    },
-    {
       "UUID": "03b0b84a-2689-77c2-5ef6-ebcf88b88037",
       "Name": "Better Dyeing"
     },
@@ -155,10 +147,6 @@
     {
       "UUID": "f1fb2681-cfcd-41e9-9b61-1a11fe29c1de",
       "Name": "Sandi's Waypoint Only Fast Travel - No UI"
-    },
-    {
-      "UUID": "b8bdec06-fa32-4054-e37e-fe224cdd05c2",
-      "Name": "BG3 Text Chat"
     },
     {
       "UUID": "115ef7db-7b44-4f16-83ea-9866f3ae729f",
@@ -249,10 +237,6 @@
       "Name": "VolitionCabinet"
     },
     {
-      "UUID": "96bc14a7-733e-4bea-859d-3695d745efc1",
-      "Name": "Mazzle_Lib"
-    },
-    {
       "UUID": "719442c4-c1bb-4946-aae3-60682547c448",
       "Name": "================|            Libraries - Frameworks"
     },
@@ -275,10 +259,6 @@
     {
       "UUID": "54ea15da-a9ae-453e-bb7c-ecf597cdb9be",
       "Name": "Oops All Characters!"
-    },
-    {
-      "UUID": "7ea21a3c-3922-46fe-a258-26d396dcd686",
-      "Name": "Feat Requirements Framework"
     },
     {
       "UUID": "f7383036-7c4f-4b34-9b92-ef6c2c9afc41",
@@ -461,10 +441,6 @@
       "Name": "Voss' Silver Sword Glow Fix"
     },
     {
-      "UUID": "da68e6b5-0a64-4ea3-b590-edd1d35d86f0",
-      "Name": "Sandal Straightener"
-    },
-    {
       "UUID": "aebc61cd-f507-4cbd-8def-56dfdb983dab",
       "Name": "================|            User Interface            |================"
     },
@@ -601,34 +577,6 @@
       "Name": "================|            Script Extender - Utilities"
     },
     {
-      "UUID": "ad95bd1c-1a80-45fb-b73b-9eea1f8e58d0",
-      "Name": "Mazzle's EZ-Documentation"
-    },
-    {
-      "UUID": "4904dae6-571a-40e3-8de6-eca68d2b0319",
-      "Name": "Mazzle's Photo Hub"
-    },
-    {
-      "UUID": "fc5ecba8-bcb0-423f-a0b4-f8537322c7bd",
-      "Name": "Mazzle's Tav's Journal"
-    },
-    {
-      "UUID": "f0a0f197-8b85-438c-9a71-a9d76d0e9d70",
-      "Name": "Mazzle's FreeCam"
-    },
-    {
-      "UUID": "d347879f-4a0f-4868-9987-528f21040d01",
-      "Name": "Tav's Clock"
-    },
-    {
-      "UUID": "fbee705d-2adb-4e67-b7e7-09e34d71cf6a",
-      "Name": "Mazzle Level Directory"
-    },
-    {
-      "UUID": "677bbf38-2958-468a-85d4-7d30df553ea7",
-      "Name": "Mazzle's Court Of Intense Judgment"
-    },
-    {
       "UUID": "7a671e11-7692-463b-a873-c4353743db2d",
       "Name": "Records"
     },
@@ -649,16 +597,8 @@
       "Name": "EasyCheat"
     },
     {
-      "UUID": "84b2cdba-ad21-4d8c-97d6-c09b95a6d9b4",
-      "Name": "Scribe"
-    },
-    {
       "UUID": "3fe1bccd-53b2-460e-ab69-c8f7a8da729c",
       "Name": "Console Commands"
-    },
-    {
-      "UUID": "a7284012-f754-487c-b00c-0f83e9f42bec",
-      "Name": "ReassignNecromancyOfThay"
     },
     {
       "UUID": "390fe96d-d38a-49ef-a522-9335d0a948d6",
@@ -721,10 +661,6 @@
       "Name": "AutoHideSummons"
     },
     {
-      "UUID": "914bc22a-8a96-44d5-a354-c032f4b43e73",
-      "Name": "Summon Initiative Fixer"
-    },
-    {
       "UUID": "26e7658b-ae40-46f2-b032-405e2fb09719",
       "Name": "ProgressionPreview"
     },
@@ -757,12 +693,12 @@
       "Name": "Lae'zel's Cage Trap Fixed"
     },
     {
-      "UUID": "b05f6ce7-e57d-4ed4-bedf-8a5b4c1651db",
-      "Name": "Mazzle's Group Climbing Fix"
-    },
-    {
       "UUID": "403981cf-2d44-462c-9ccf-c83e35a97a40",
       "Name": "Finished Business"
+    },
+    {
+      "UUID": "8ea68c14-79d3-4232-a864-3b060780cd5e",
+      "Name": "Goon's Misc Bug Fixes"
     },
     {
       "UUID": "d0a44f6f-a789-4d42-be1e-5fef92eb2444",
@@ -881,10 +817,6 @@
       "Name": "Dice Roulette"
     },
     {
-      "UUID": "0408bb4a-fbb8-454f-9878-0e9dc0c92039",
-      "Name": "No Combat Saving"
-    },
-    {
       "UUID": "6b8a9298-e0bc-402c-b8e9-5c1a5fa556a1",
       "Name": "Dynamic Camp Supply Cost"
     },
@@ -895,22 +827,6 @@
     {
       "UUID": "1fe3dfe1-1a4d-4677-a2dd-9dcae0d704eb",
       "Name": "Vendor Stock Control"
-    },
-    {
-      "UUID": "5b127407-1697-4c6b-986f-15fed6415375",
-      "Name": "Mazzle's GizmoLib (Move, Rotate, Scale Anything)"
-    },
-    {
-      "UUID": "cab43dc3-386a-4a6f-be00-3721b55ee603",
-      "Name": "Mazzle's FOCK (Floating Overhead Clutter Killer)"
-    },
-    {
-      "UUID": "d686bf9f-7f11-4da8-8ed1-4e17a2256988",
-      "Name": "Mazzle's Everybody Blinks"
-    },
-    {
-      "UUID": "d7119baf-4001-4f3a-9dca-ca06f8565e78",
-      "Name": "Mazzle's Stolen Glances"
     },
     {
       "UUID": "cf992669-1146-48cd-ad25-6ce6e2f94491",
@@ -965,60 +881,20 @@
       "Name": "Shadowheart's Nightly Hairdo"
     },
     {
+      "UUID": "4d7bfe95-4c03-408a-80b4-d79729ef98d8",
+      "Name": "Tav's Nightly Hairdo"
+    },
+    {
       "UUID": "fb08d177-db10-46a1-8da4-bc51a94de5b4",
       "Name": "Custom Smart Containers"
     },
     {
-      "UUID": "fc5b82ef-64b9-41a1-8714-0071dd4f1add",
-      "Name": "================|            Gooner Mods            |================"
+      "UUID": "23f93487-d384-40f7-b769-3f405efb2cad",
+      "Name": "================|            Photo Mode            |================"
     },
     {
       "UUID": "e641c689-4da2-42d0-a286-aeb962618556",
       "Name": "BG3AF"
-    },
-    {
-      "UUID": "df8b9877-5662-4411-9d08-9ee2ec4d8d9e",
-      "Name": "BG3SX"
-    },
-    {
-      "UUID": "a72cf004-581f-4efa-ae4f-687101b3ed54",
-      "Name": "Lewd Add-on Animations"
-    },
-    {
-      "UUID": "6db3c660-a33d-49ee-aaaa-a16c18e75f3e",
-      "Name": "BG3SX AnimAddon"
-    },
-    {
-      "UUID": "5bec95b6-add5-4311-860a-fb3250e09005",
-      "Name": "WickedAnims"
-    },
-    {
-      "UUID": "32fa9035-49c3-4bd2-9cda-a1a91e6aa71e",
-      "Name": "Shadowheart Selunite Hair Fix"
-    },
-    {
-      "UUID": "14bb099a-6a83-45de-a688-b333babd5d72",
-      "Name": "SweatySex"
-    },
-    {
-      "UUID": "15cf54bf-0eb3-c848-d96d-92ae5445c43e",
-      "Name": "ClimbableBeds"
-    },
-    {
-      "UUID": "bd5cea4c-7356-2e53-b216-16b7e86bd471",
-      "Name": "SCC_Petplay"
-    },
-    {
-      "UUID": "85a85b03-5dd1-458e-8de9-f70808dda834",
-      "Name": "Haarlep Unleashed: BG3SX Edition"
-    },
-    {
-      "UUID": "e47cfc02-4a5e-437f-abbf-d795f5b9963e",
-      "Name": "BG3SX Racial Compatibility Framework"
-    },
-    {
-      "UUID": "23f93487-d384-40f7-b769-3f405efb2cad",
-      "Name": "================|            Photo Mode            |================"
     },
     {
       "UUID": "019ebd1d-bb7d-742d-9066-7e5a5da43f9e",
@@ -1070,7 +946,7 @@
     },
     {
       "UUID": "c32b4838-5fad-35e4-1fbc-ffc92d36ae6f",
-      "Name": "ZillionZ_of_Animations_by_Echo"
+      "Name": "ZillionZ of Animations by Echo"
     },
     {
       "UUID": "89563f25-cd72-a4a8-5b85-9160ab634d42",
@@ -1079,10 +955,6 @@
     {
       "UUID": "c53d8482-26c0-4625-1773-884bb7fe9236",
       "Name": "FF Mega Pose Pack"
-    },
-    {
-      "UUID": "9188d216-88f7-f1c7-3499-490804ddf83c",
-      "Name": "FF Mega Pack - NSFW"
     },
     {
       "UUID": "17b21d55-5d5c-92ad-e002-a40d5d52afe3",
@@ -2286,7 +2158,7 @@
     },
     {
       "UUID": "91c2d035-4673-426b-a630-46a4f27493d6",
-      "Name": "Stackable ASI Feats - Essential Feats"
+      "Name": "Stackable ASI Feats - Essential Feats Patch - DIQ"
     },
     {
       "UUID": "6ab628a6-8473-401a-bc4f-bfba038c1e0f",
@@ -2295,10 +2167,6 @@
     {
       "UUID": "8bc1f58a-73b4-4a34-9915-1be4c473dfd9",
       "Name": "================|            Races - Reworks"
-    },
-    {
-      "UUID": "747b3382-ec91-3cd6-9661-f29e769e831f",
-      "Name": "ImprovedHighElfCantrips"
     },
     {
       "UUID": "0e832286-e94d-6540-92ba-25c21d1c0eec",
@@ -4829,10 +4697,6 @@
       "Name": "Immersive Dialogues"
     },
     {
-      "UUID": "b05a2aad-1668-43b1-8722-7c5d02765fda",
-      "Name": "VoicedLinesPriority"
-    },
-    {
       "UUID": "ae2203ca-54a7-787c-0102-1d2e5e2ad04f",
       "Name": "VlaakithPortraitDialogueFix"
     },
@@ -5085,6 +4949,10 @@
       "Name": "Companion Combat Death Reactivity"
     },
     {
+      "UUID": "b7e23e9a-986f-4cdf-a911-893d6a8ef19d",
+      "Name": "Shadowheart Confronts Viconia Fix"
+    },
+    {
       "UUID": "ad75220d-4fdf-61d1-38e1-e934c815eefb",
       "Name": "EmperorFollowerDialogueEx"
     },
@@ -5193,10 +5061,6 @@
       "Name": "Goon's Companion Protection"
     },
     {
-      "UUID": "48cc6be3-f1c4-4acb-9172-189f13b1d753",
-      "Name": "JWL Drop All The Loot"
-    },
-    {
       "UUID": "a634d210-9926-494d-95bd-f263a092790e",
       "Name": "MusicPerformWorkaround"
     },
@@ -5227,10 +5091,6 @@
     {
       "UUID": "1ea9eba9-5cc8-4c1f-9032-f9087f9b414c",
       "Name": "Sensible Ambushing"
-    },
-    {
-      "UUID": "9e423dae-d998-4f99-a5ae-347096b59a6c",
-      "Name": "DualWieldToggle"
     },
     {
       "UUID": "da0ff8c8-4028-4ceb-b918-ca530cd31900",
@@ -5337,16 +5197,12 @@
       "Name": "Lighting Template Fixes"
     },
     {
-      "UUID": "61bf99e2-a0ee-817e-f420-adb2bcf2c3f9",
-      "Name": "SGT_Immersive Environment - Act 1"
+      "UUID": "4adff86c-7228-4622-bbba-c28c64220184",
+      "Name": "SGT_Immersive Environment - All In One"
     },
     {
-      "UUID": "140026d6-4bf0-d483-6a90-7452e717fdd9",
-      "Name": "SGT_Immersive Environment - Act 2"
-    },
-    {
-      "UUID": "477c0c98-58bc-28f7-e702-9af8f241a41d",
-      "Name": "SGT_Immersive Environment - Act 3"
+      "UUID": "78066c89-7e01-30d1-d9e4-c9e10af27854",
+      "Name": "SGT_Depths of Faerun - Dungeons Overhaul"
     },
     {
       "UUID": "7b7943e1-f099-4dab-bfda-dbe7cef79db4",
